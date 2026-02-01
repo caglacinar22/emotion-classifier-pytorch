@@ -1,0 +1,6 @@
+venv/
+data/emotions.csv
+emotion_model.pt
+__pycache__/
+.idea/
+
